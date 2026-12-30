@@ -1,0 +1,11 @@
+{
+  "id": "00000000-0000-4000-8000-000000000031",
+  "account_id": "00000000-0000-4000-8000-000000000001",
+  "status": "committed",
+  "revision": 2,
+  "detected_rows": 3,
+  "extracted_rows": 3,
+  "rejected_rows": 0,
+  "reconciliation_status": "pass",
+  "issues": []
+}
