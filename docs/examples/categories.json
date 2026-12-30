@@ -1,0 +1,19 @@
+{
+  "currency": "INR",
+  "from": "2026-01-01",
+  "to": "2026-01-31",
+  "items": [
+    {
+      "category_id": "00000000-0000-4000-8000-000000000022",
+      "category_name": "Housing",
+      "net_expense_paise": 1800000,
+      "transaction_count": 1
+    },
+    {
+      "category_id": "00000000-0000-4000-8000-000000000023",
+      "category_name": "Groceries",
+      "net_expense_paise": 4500,
+      "transaction_count": 1
+    }
+  ]
+}

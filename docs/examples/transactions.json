@@ -1,0 +1,55 @@
+{
+  "page": 1,
+  "page_size": 20,
+  "total": 3,
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "transaction_date": "2026-01-03",
+      "value_date": null,
+      "description": "Synthetic grocery purchase",
+      "direction": "debit",
+      "amount_paise": 4500,
+      "balance_paise": 6695500,
+      "transaction_type": "expense",
+      "category": {
+        "id": "00000000-0000-4000-8000-000000000023",
+        "name": "Groceries"
+      },
+      "review_status": "reviewed",
+      "revision": 1
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "transaction_date": "2026-01-02",
+      "value_date": null,
+      "description": "Synthetic rent",
+      "direction": "debit",
+      "amount_paise": 1800000,
+      "balance_paise": 6700000,
+      "transaction_type": "expense",
+      "category": {
+        "id": "00000000-0000-4000-8000-000000000022",
+        "name": "Housing"
+      },
+      "review_status": "reviewed",
+      "revision": 1
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "transaction_date": "2026-01-01",
+      "value_date": null,
+      "description": "Synthetic salary",
+      "direction": "credit",
+      "amount_paise": 8500000,
+      "balance_paise": 8500000,
+      "transaction_type": "income",
+      "category": null,
+      "review_status": "reviewed",
+      "revision": 1
+    }
+  ]
+}
