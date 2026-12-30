@@ -1,9 +1,9 @@
-# Sensitive local data — never commit bank statements or financial exports
-/data/
-/uploads/
-/exports/
-/backups/
-/secrets/
+# Local financial data: never commit it.
+data/
+uploads/
+exports/
+backups/
+secrets/
 *.pdf
 *.csv
 *.xls
@@ -11,8 +11,6 @@
 *.ofx
 *.qif
 *.db
-*.sqlite
-*.sqlite3
 *.db-*
 *.sqlite*
 *.log
