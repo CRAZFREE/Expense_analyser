@@ -50,4 +50,4 @@ Never commit real bank statements, transaction exports, databases, passwords, or
 
 ## Development process
 
-Use a `feature/<topic>` branch and a pull request into `main`. Keep changes small and tested.
+Use a `feature/<topic>` or `fix/<topic>` branch from `develop`. Open a pull request into `develop`; release tested changes through a `develop` → `main` pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for review and data safety conventions.
