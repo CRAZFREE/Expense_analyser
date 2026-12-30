@@ -1,0 +1,48 @@
+# Sensitive local data — never commit bank statements or financial exports
+/data/
+/uploads/
+/exports/
+/backups/
+/secrets/
+*.pdf
+*.csv
+*.xls
+*.xlsx
+*.ofx
+*.qif
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite*
+*.log
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Frontend
+node_modules/
+.vite/
+coverage/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
