@@ -11,7 +11,7 @@
 
 Browser (React + TypeScript) -> FastAPI -> service layer -> parser / processing / intelligence / analytics -> repository layer -> SQLite.
 
-Bank adapters implement one common parser contract. Each format must be verified against synthetic or appropriately anonymized samples before enabling it. SQLite and SQLAlchemy with Alembic are planned; PostgreSQL is a future deployment option. User corrections must override machine guesses.
+Bank adapters implement one common parser contract. Each format must be verified against synthetic or appropriately anonymized samples before enabling it. SQLite and SQLAlchemy with Alembic provide the initial schema; PostgreSQL is a future deployment option. User corrections must override machine guesses.
 
 ## Import lifecycle
 1. Validate file type, size and account selection.
@@ -21,11 +21,11 @@ Bank adapters implement one common parser contract. Each format must be verified
 5. Persist accepted data atomically with provenance.
 6. Compute metrics from accepted records.
 
-## Data model (planned)
-Users, bank accounts, statements, transactions, statement-to-transaction mappings, categories, merchants, classification history and transfer links. All user-owned data will carry an ownership boundary.
+## Data model
+DEV-03 implements local owner partitions, bank accounts, statements, transactions, and statement-to-transaction mappings with scoped foreign keys. Categories, merchants, classification history and transfer links remain planned. See [persistence](persistence.md).
 
 ## Financial semantics
 Distinguish spending from transfers, investments, cash withdrawals, debt principal and settlements. Refunds offset related spending. Unresolved transactions remain in a review queue. Ratios with zero denominators are unavailable.
 
 ## Implementation status
-Only the API health endpoint and frontend connectivity screen are part of this foundation. Database, parsers and all financial features are future work.
+The API health endpoint, frontend connectivity screen, canonical parser contract, and initial persistence schema are implemented. Bank adapters, import orchestration, financial processing and analytics remain future work.
