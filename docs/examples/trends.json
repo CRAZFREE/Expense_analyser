@@ -1,0 +1,15 @@
+{
+  "currency": "INR",
+  "from": "2026-01-01",
+  "to": "2026-01-31",
+  "granularity": "month",
+  "items": [
+    {
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "income_paise": 8500000,
+      "net_expense_paise": 1804500,
+      "net_cash_flow_paise": 6695500
+    }
+  ]
+}

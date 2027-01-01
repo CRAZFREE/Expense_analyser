@@ -1,0 +1,14 @@
+{
+  "currency": "INR",
+  "from": "2026-01-01",
+  "to": "2026-01-31",
+  "income_paise": 8500000,
+  "net_expense_paise": 1804500,
+  "net_savings_paise": 6695500,
+  "savings_rate_percent": 78.7705882353,
+  "net_cash_flow_paise": 6695500,
+  "unresolved_count": 0,
+  "unresolved_gross_paise": 0,
+  "transaction_count": 3,
+  "coverage": "observed"
+}
