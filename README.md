@@ -2,7 +2,7 @@
 
 A local-first application for turning bank statements into useful expense and cash-flow analytics.
 
-**Status:** repository foundation (pre-MVP). Statement import, classification, persistence, and dashboard analytics are not implemented yet.
+**Status:** repository foundation (pre-MVP). The parser contract and initial SQLite persistence schema are implemented; statement import, classification, and dashboard analytics are not implemented yet.
 
 ## Planned functionality
 - Manual statement import: HDFC, SBI, PNB and Canara Bank (formats to be validated).
@@ -44,9 +44,9 @@ Open http://127.0.0.1:5173. API docs: http://127.0.0.1:8000/docs.
 
 Backend checks: from `backend/`, run `python -m pytest` using the virtual environment. Frontend check: `npm run build` from `frontend/`.
 
-## Privacy
+## Persistence\n\nSee [DEV-03 persistence setup](docs/persistence.md) to initialize and test the local database. Use synthetic data only.\n\n## Privacy
 
-Never commit real bank statements, transaction exports, databases, passwords, or financial identifiers. Use synthetic fixtures only. Read [the data policy](docs/data-policy.md). The starter does not yet store or accept financial data.
+Never commit real bank statements, transaction exports, databases, passwords, or financial identifiers. Use synthetic fixtures only. Read [the data policy](docs/data-policy.md). The API does not yet accept financial data; the local schema is for synthetic testing only.
 
 ## Development process
 
